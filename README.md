@@ -125,26 +125,7 @@ with a growing interest in UX/UI design and full-stack development.</p>
 </table>
 </div>
 
-# 🏆 GitHub Achievements
-<p align="left">
-  <a href="https://github.com/nuntawatt?tab=achievements">
-    <img src="https://github.githubassets.com/assets/pull-shark-default-498c117a9513.png" width="65" alt="Pull Shark x3" title="Pull Shark x3"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/nuntawatt?tab=achievements">
-    <img src="https://github.githubassets.com/assets/pair-extraordinaire-default-e96754020a6c.png" width="65" alt="Pair Extraordinaire" title="Pair Extraordinaire x3"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/nuntawatt?tab=achievements">
-    <img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="65" alt="Quickdraw" title="Quickdraw"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/nuntawatt?tab=achievements">
-    <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="65" alt="YOLO" title="YOLO"/>
-  </a>
-</p>
-
-# ⚡ GitHub Developer Stats
+# GitHub Developer Stats
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=nuntawatt&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Nuntawat GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nuntawatt&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
