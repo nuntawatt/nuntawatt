@@ -125,15 +125,6 @@ with a growing interest in UX/UI design and full-stack development.</p>
 </table>
 </div>
 
-# GitHub Developer Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nuntawatt&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Nuntawat GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nuntawatt&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=nuntawatt&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
-</p>
-
 # Socials
 <p align="left">
   <a href="https://www.facebook.com/nuntawat.morgorn" target="_blank" rel="noreferrer">
